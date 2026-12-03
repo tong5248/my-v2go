@@ -1,0 +1,1 @@
+vless://1c0250ec-2dbc-40be-bd18-90b5e812ceaa@89.147.108.252:443?encryption=none&security=tls&sni=pg.fm6dw.dpdns.org&fp=chrome&type=ws&path=%2F%3Fed%3D2048fp%3Dchrome&host=pg.fm6dw.dpdns.org#v2go%20%7C%20%F0%9F%87%AE%F0%9F%87%B8%20IS%20%7C%20VLESS%20%7C%202385
