@@ -1,2 +1,1 @@
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTppbG82bzR4cnpiY3BoYWtn@45.144.164.241:1081#v2go%20%7C%20%F0%9F%87%B9%F0%9F%87%AD%20TH%20%7C%20SS%20%7C%203759
-trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@103.107.53.42:443?security=tls&sni=uuu-2-8uuu.ccc3cosmo.top&fp=firefox&type=ws&host=uuu-2-8uuu.ccc3cosmo.top&path=%2Fimages#v2go%20%7C%20%F0%9F%87%B9%F0%9F%87%AD%20TH%20%7C%20TROJAN%20%7C%203883
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTppbG82bzR4cnpiY3BoYWtn@45.144.164.241:1081#v2go%20%7C%20%F0%9F%87%B9%F0%9F%87%AD%20TH%20%7C%20SS%20%7C%203385
