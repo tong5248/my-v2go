@@ -1,27 +1,27 @@
 # V2Ray Config Update Summary
-Generated on: 2026-12-06 19:41:52 UTC
+Generated on: 2026-12-07 05:17:47 UTC
 
 ## Configuration Statistics
-- Total unique configurations: 7640
+- Total unique configurations: 7721
 - Protocol breakdown:
-  - vmess: 1834 configs
-  - vless: 3138 configs
-  - trojan: 507 configs
-  - ss: 2161 configs
+  - vmess: 1829 configs
+  - vless: 3200 configs
+  - trojan: 510 configs
+  - ss: 2181 configs
   - ssr: 0 configs
-  - hy2: 0 configs
+  - hy2: 1 configs
   - tuic: 0 configs
   - warp://: 0 configs
 
 ## Performance
-- Processing time: 58.49 seconds
-- Duplicate removal: 90.1% reduction (from 77441 to 7640)
+- Processing time: 60.51 seconds
+- Duplicate removal: 90.1% reduction (from 78239 to 7721)
 
 ## ⚠️ Failed Links (404 or Errors)
 The following sources could not be reached or returned no data:
-- https://raw.githubusercontent.com/mfuu/v2ray/master/v2ray (HTTP 404)
 - https://raw.githubusercontent.com/ebrasha/free-v2ray-public-list/refs/heads/main/all_extracted_configs.txt (HTTP 404)
-- https://raw.githubusercontent.com/miladtahanian/V2ray-Config/main/All_Configs_Sub.txt (HTTP 404)
+- https://raw.githubusercontent.com/mfuu/v2ray/master/v2ray (HTTP 404)
 - https://raw.githubusercontent.com/itsyebekhe/PSG/main/lite/subscriptions/xray/normal/mix (HTTP 404)
 - https://raw.githubusercontent.com/MahsaNetConfigTopic/config/refs/heads/main/xray_final.txt (HTTP 404)
+- https://raw.githubusercontent.com/miladtahanian/V2ray-Config/main/All_Configs_Sub.txt (HTTP 404)
 - https://github.com/Epodonios/v2ray-configs/raw/main/All_Configs_Sub.txt (HTTP 404)
